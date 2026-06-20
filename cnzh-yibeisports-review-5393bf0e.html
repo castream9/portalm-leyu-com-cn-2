@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>易倍体育 · 让发现变得简单</title>
+    <style>
+        /* 极简留白 · 温和叙事 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f7f6f4;
+            color: #1e1e1e;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            padding: 2.4rem 1.2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page {
+            max-width: 700px;
+            width: 100%;
+        }
+
+        /* 开场 —— 短句留白 */
+        .opening {
+            margin-bottom: 2.8rem;
+            border-left: 3px solid #b7a99a;
+            padding-left: 1.4rem;
+        }
+
+        .opening p {
+            font-size: 1.2rem;
+            font-weight: 350;
+            letter-spacing: 0.02em;
+            color: #3b3b3b;
+        }
+
+        .opening .small-note {
+            margin-top: 0.6rem;
+            font-size: 0.85rem;
+            color: #7a7a7a;
+        }
+
+        /* 标题层级 */
+        h1 {
+            font-weight: 360;
+            font-size: 2.1rem;
+            letter-spacing: 0.01em;
+            margin: 2rem 0 0.5rem 0;
+            color: #1f1f1f;
+        }
+
+        h2 {
+            font-weight: 340;
+            font-size: 1.5rem;
+            margin: 2.4rem 0 1rem 0;
+            color: #2d2d2d;
+            border-bottom: 1px solid #e2ddd6;
+            padding-bottom: 0.4rem;
+        }
+
+        h3 {
+            font-weight: 380;
+            font-size: 1.15rem;
+            margin: 1.6rem 0 0.5rem 0;
+            color: #3f3f3f;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+            color: #2b2b2b;
+        }
+
+        /* 承接段落、温和过渡 */
+        .bridge {
+            background: #fefdfb;
+            padding: 1.8rem 2rem;
+            border-radius: 20px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.02);
+            margin: 2.2rem 0;
+        }
+
+        .bridge p {
+            margin-bottom: 0.8rem;
+        }
+
+        /* 特点列表 —— 卡片式，淡雅 */
+        .feature-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+            margin: 2rem 0 1.8rem 0;
+        }
+
+        .feature-item {
+            background: #ffffffef;
+            flex: 1 1 200px;
+            padding: 1.3rem 1.2rem;
+            border-radius: 28px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+            transition: all 0.15s ease;
+            border: 1px solid #eeebe6;
+        }
+
+        .feature-item:hover {
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+            border-color: #d9cfc4;
+        }
+
+        .feature-item .title {
+            font-weight: 420;
+            font-size: 1rem;
+            letter-spacing: 0.02em;
+            margin-bottom: 0.5rem;
+            color: #2a2a2a;
+        }
+
+        .feature-item .desc {
+            font-size: 0.92rem;
+            color: #545454;
+            line-height: 1.5;
+        }
+
+        /* 温和结尾 */
+        .closing {
+            margin-top: 3rem;
+            padding: 2rem 0 1rem 0;
+            border-top: 1px solid #e3ddd6;
+            font-size: 0.95rem;
+            color: #4c4c4c;
+        }
+
+        .closing a {
+            color: #3d3d3d;
+            text-decoration: underline;
+            text-underline-offset: 0.15em;
+            text-decoration-thickness: 1px;
+            text-decoration-color: #b7a99a;
+            font-weight: 380;
+            transition: color 0.1s;
+        }
+
+        .closing a:hover {
+            color: #8b7b6b;
+            text-decoration-color: #8b7b6b;
+        }
+
+        /* 内嵌在句子里的链接 */
+        .inline-link {
+            color: #3d3d3d;
+            text-decoration: underline;
+            text-underline-offset: 0.12em;
+            text-decoration-thickness: 1px;
+            text-decoration-color: #c4b7a9;
+            font-weight: 370;
+            transition: color 0.1s;
+        }
+
+        .inline-link:hover {
+            color: #7f6f5f;
+            text-decoration-color: #7f6f5f;
+        }
+
+        /* 小引用 / 摘要风格 */
+        .faq-note {
+            background: #f3f1ed;
+            padding: 1.4rem 1.8rem;
+            border-radius: 40px 12px 40px 12px;
+            margin: 2rem 0;
+            font-size: 0.95rem;
+            color: #2c2c2c;
+        }
+
+        .faq-note strong {
+            font-weight: 450;
+            color: #1e1e1e;
+        }
+
+        /* 响应式细节 */
+        @media (max-width: 560px) {
+            body {
+                padding: 1.6rem 0.9rem;
+            }
+
+            h1 {
+                font-size: 1.7rem;
+            }
+
+            .bridge {
+                padding: 1.4rem 1.2rem;
+            }
+
+            .feature-grid {
+                flex-direction: column;
+            }
+
+            .feature-item {
+                flex: 1 1 100%;
+            }
+
+            .opening {
+                padding-left: 1rem;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .page {
+                max-width: 740px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- 开场短句：从用户想要快速识别用途的角度 -->
+    <div class="opening">
+        <p>一次打开页面，就能判断一个网站是否为自己所需。</p>
+        <div class="small-note">—— 您希望节省的，正是那份“再确认一次”的精力。</p></div>
+    </div>
+
+    <!-- 标题，但不用硬广，只说明存在 -->
+    <h1>关于易倍体育</h1>
+
+    <!-- 承接段落：温和叙述网站用途 -->
+    <div class="bridge">
+        <p>很多朋友第一次看到「易倍体育」这个名称时，会自然联想到体育资讯、赛事动态或相关服务。实际上，它是一个综合类在线平台，聚合了多元的体育相关内容与互动方式，为不同兴趣的用户提供信息获取的渠道。</p>
+        <p>如果您平时喜欢浏览体育新闻、关注赛事进展，或者只是想找一个内容相对集中的地方随便看看，那么您可能会对 <a href="https://cnzh-yibeisports.com" class="inline-link">易倍体育</a> 产生兴趣。平台界面以简洁实用为主，没有过多复杂跳转，适合快速了解当前有什么。</p>
+    </div>
+
+    <!-- 特点列表：温和、克制，不讲夸张功能 -->
+    <h2>常见特点一览</h2>
+    <div class="feature-grid">
+        <div class="feature-item">
+            <div class="title">内容覆盖面</div>
+            <div class="desc">涵盖多种主流体育项目与赛事，从常规联赛到小众项目，信息来源相对丰富。</div>
+        </div>
+        <div class="feature-item">
+            <div class="title">浏览方式</div>
+            <div class="desc">采用列表与分类结合的形式，便于根据个人偏好筛选感兴趣的内容板块。</div>
+        </div>
+        <div class="feature-item">
+            <div class="title">更新节奏</div>
+            <div class="desc">保持一定频次的动态更新，适合习惯每日或隔日浏览的用户。</div>
+        </div>
+        <div class="feature-item">
+            <div class="title">界面语言</div>
+            <div class="desc">全中文界面，减少阅读障碍，方便快速定位信息。</div>
+        </div>
+    </div>
+
+    <!-- 场景段落（类似FAQ摘要）不用问题形式，只是自然描述 -->
+    <div class="faq-note">
+        <strong>一个小场景：</strong> 周末晚上想看几场关键比赛的结果，但不想打开多个应用。这时打开浏览器，直接进入 <a href="https://cnzh-yibeisports.com" class="inline-link">易倍体育</a>，首页往往已经列出热门赛事的简要信息。当然，每个人的使用习惯不同，有人喜欢深度分析，有人只需要比分——这个网站更偏向后者那种轻量、直接的风格。
+    </div>
+
+    <!-- 另一段温和提示，不是鼓励点击，只是客观描述 -->
+    <h3>使用前的小提醒</h3>
+    <p>和其他线上平台一样，建议您在浏览时根据自己的兴趣和需求选择内容。网站没有强制注册或复杂流程，直接打开即可看到当前的主要内容排列。如果您想进一步了解某个赛事或专题，可以借助站内分类导航继续探索。</p>
+
+    <!-- 温和结尾：自然收束，再次嵌入链接（句子内） -->
+    <div class="closing">
+        <p>如果您想亲自感受一下这个平台的氛围，可以随时访问 <a href="https://cnzh-yibeisports.com">易倍体育</a>。页面内容会随赛事进程自然变化，每次打开都可能发现一些新的信息。希望它能在您需要的时候，提供一点便利。</p>
+        <p style="margin-top: 1.2rem; font-size: 0.9rem; color: #6b6b6b;">—— 简单、直接，没有多余的干扰。</p>
+    </div>
+
+</div>
+</body>
+</html>
