@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>乐竞体育 · 知识库索引</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f8f9fa;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #1e1f24;
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 28px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.03);
+      padding: 2.5rem 2.2rem;
+    }
+
+    /* 极简留白 + 窄版心 */
+    @media (max-width: 540px) {
+      .page {
+        padding: 1.8rem 1.2rem;
+      }
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.25rem;
+      color: #131418;
+      border-left: 4px solid #2e7f7a;
+      padding-left: 1rem;
+    }
+
+    .sub {
+      color: #5e636d;
+      margin-bottom: 2rem;
+      font-size: 0.95rem;
+      border-bottom: 1px solid #e7e9ed;
+      padding-bottom: 1rem;
+    }
+
+    .section-title {
+      font-size: 1.2rem;
+      font-weight: 500;
+      margin: 2.2rem 0 1rem 0;
+      color: #1b1c22;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .section-title small {
+      font-weight: 400;
+      font-size: 0.85rem;
+      color: #7b8291;
+    }
+
+    .intro-box {
+      background: #f2f5f7;
+      padding: 1.5rem 1.8rem;
+      border-radius: 20px;
+      margin-bottom: 2rem;
+    }
+
+    .intro-box p {
+      margin-bottom: 0.75rem;
+    }
+
+    .intro-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* 目录感卡片网格 */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 1.2rem 0 2rem 0;
+    }
+
+    .card-item {
+      background: #f9fafb;
+      border-radius: 18px;
+      padding: 1rem 1.2rem;
+      border: 1px solid #edf0f2;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .card-item:hover {
+      background: #ffffff;
+      border-color: #bcc9d4;
+    }
+
+    .card-item strong {
+      display: block;
+      font-weight: 500;
+      margin-bottom: 0.2rem;
+      color: #1d2c3a;
+    }
+
+    .card-item span {
+      font-size: 0.9rem;
+      color: #4f5663;
+    }
+
+    .note {
+      background: #f1f4fa;
+      border-left: 4px solid #3b7c8c;
+      padding: 1rem 1.5rem;
+      border-radius: 0 16px 16px 0;
+      margin: 1.8rem 0;
+    }
+
+    .note p {
+      margin-bottom: 0.4rem;
+    }
+
+    .tip-box {
+      background: #ffffff;
+      border: 1px dashed #b7c3d4;
+      border-radius: 24px;
+      padding: 1.2rem 1.6rem;
+      margin: 1.5rem 0;
+    }
+
+    .tip-box .tip-label {
+      font-weight: 500;
+      font-size: 0.85rem;
+      color: #3b6773;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+      margin-bottom: 0.2rem;
+    }
+
+    .faq-mini {
+      background: #f7f7fa;
+      border-radius: 20px;
+      padding: 1.5rem;
+      margin: 2rem 0 1rem;
+    }
+
+    .faq-mini dt {
+      font-weight: 500;
+      margin-top: 1rem;
+      margin-bottom: 0.25rem;
+      color: #171b26;
+    }
+
+    .faq-mini dt:first-child {
+      margin-top: 0;
+    }
+
+    .faq-mini dd {
+      margin-left: 0;
+      padding-left: 0.2rem;
+      color: #404757;
+      font-size: 0.95rem;
+    }
+
+    .link-sentence {
+      background: #f0f3f7;
+      border-radius: 10px;
+      padding: 0.3rem 0.6rem;
+      display: inline-block;
+      line-height: 1.4;
+    }
+
+    a {
+      color: #1d6f6a;
+      text-decoration: none;
+      border-bottom: 1px solid #bdd0d4;
+      transition: border-color 0.1s, color 0.1s;
+    }
+
+    a:hover {
+      color: #0a4d48;
+      border-bottom-color: #1d6f6a;
+    }
+
+    .footer-note {
+      margin-top: 2.5rem;
+      border-top: 1px solid #e1e5ea;
+      padding-top: 1.2rem;
+      font-size: 0.9rem;
+      color: #58606e;
+      text-align: left;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #eaeef2;
+      margin: 1.8rem 0;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <h1>乐竞体育 · 知识索引</h1>
+  <div class="sub">日常查询 · 对照 · 延伸阅读</div>
+
+  <!-- hero 说明区 -->
+  <div class="intro-box">
+    <p>
+      这里是围绕「乐竞体育」搭建的一份轻知识库入口——不求面面俱到，只希望在你需要快速查阅、对比信息或延伸理解时，提供一个稳定的起点。
+    </p>
+    <p>
+      所有内容均以公开资料与常识性归纳为基础，不做任何竞技结果预测或资金引导。
+    </p>
+  </div>
+
+  <!-- 目录感布局：卡片网格 -->
+  <div class="section-title">
+    📋 常见查询分类 <small>速览 · 对照</small>
+  </div>
+  <div class="card-grid">
+    <div class="card-item">
+      <strong>项目规则</strong>
+      <span>赛制、计分、常用术语</span>
+    </div>
+    <div class="card-item">
+      <strong>数据统计</strong>
+      <span>联赛排名、选手记录</span>
+    </div>
+    <div class="card-item">
+      <strong>术语对照</strong>
+      <span>中文/英文/缩写</span>
+    </div>
+    <div class="card-item">
+      <strong>赛事日历</strong>
+      <span>常规赛、杯赛节点</span>
+    </div>
+    <div class="card-item">
+      <strong>历史档案</strong>
+      <span>经典场次、规则演变</span>
+    </div>
+    <div class="card-item">
+      <strong>延伸阅读</strong>
+      <span>战术分析、人物访谈</span>
+    </div>
+  </div>
+
+  <!-- 提示区 -->
+  <div class="tip-box">
+    <div class="tip-label">💡 查阅提示</div>
+    <p>
+      多数信息可在 <a href="https://c-zh-lejingsports.com">乐竞体育</a> 的基础栏目中找到对应。建议先使用关键词搜索，再对照分类索引做细查。如果遇到规则争议或数据矛盾，优先参考官方最新公告。
+    </p>
+  </div>
+
+  <!-- 相关信息区 + 说明 -->
+  <div class="section-title">
+    📎 相关信息与背景
+  </div>
+  <p>
+    不同类型的赛事在积分、局数、暂停规则上常有细微差别。比如杯赛淘汰赛与联赛循环赛的加时机制、选手休息时长标准等。这些细节在日常讨论中很容易被忽略，却是准确理解比赛走向的基础。
+  </p>
+  <p style="margin-top: 0.6rem;">
+    此外，一些常见缩写（例如 BO3 / BO5，胜者组 / 败者组）也值得统一认识。如果你需要一份简洁的对照表，可以留意 <a href="https://c-zh-lejingsports.com">乐竞体育</a> 的术语整理部分。那里按字母顺序做了归纳，适合快速查阅。
+  </p>
+
+  <!-- 额外场景区 -->
+  <div class="note">
+    <p><strong>📌 使用场景举例</strong></p>
+    <p>—— 想确认某支队伍在季后赛的晋级条件？先查该赛区的积分规则，再对照当前排名。</p>
+    <p>—— 听到不熟悉的英文术语（例如“reverse sweep”），直接在术语区搜索或按首字母定位。</p>
+    <p>—— 比较不同赛区的赛制差异，可以利用「规则对照」表格快速浏览。</p>
+  </div>
+
+  <!-- FAQ 摘要区 -->
+  <div class="faq-mini">
+    <div class="section-title" style="margin-top:0;">❓ 常见疑问摘要</div>
+    <dl>
+      <dt>为什么规则每年都会调整？</dt>
+      <dd>竞技项目本身在演进，平衡性、观赏性、选手安全等因素都会推动规则更新。建议以最近一个完整赛季的版本为准。</dd>
+      <dt>数据统计主要看哪些字段？</dt>
+      <dd>通常包括胜负场、小分差、击杀/死亡/助攻（或类似指标）、地图胜率等。不同项目侧重点不同。</dd>
+      <dt>哪里有比较可靠的赛事档案？</dt>
+      <dd>官方记录与大型数据平台是主要来源。你也可以通过<a href="https://c-zh-lejingsports.com">乐竞体育</a>的索引页面找到经过整理的历史信息链接。</dd>
+    </dl>
+  </div>
+
+  <!-- 额外的延伸阅读区 -->
+  <div class="section-title">
+    📚 延伸阅读方向
+  </div>
+  <p>
+    如果某个话题让你感兴趣，可以沿着以下方向继续挖掘：战术演变脉络、不同赛区的青训体系、选手职业生涯数据可视化、以及赛事转播的幕后制作。每一条分支都值得花时间慢慢了解。
+  </p>
+  <p style="margin-top:0.5rem;">
+    而当你需要一个稳定的信息参照点时，随时回到 <a href="https://c-zh-lejingsports.com">乐竞体育</a> 的目录页，那里始终保留着最基础且经过核对的条目。
+  </p>
+
+  <hr>
+
+  <div class="footer-note">
+    <span style="opacity:0.6;">本页为知识入口式介绍，内容仅供参考，不构成专业建议。</span><br>
+    最后更新 · 基于公开资料整理
+  </div>
+
+</div>
+</body>
+</html>
